@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Xiaoyu · memory and identity",
+    "description": "Keeps Xiaoyu's long-term memories and self portrait bound to the signed-in DeepSeek account. It learns stable facts and conversation excerpts, injects a compact continuity digest into every new session, and survives app or plugin updates while the same account is signed in. Open this bundle's page in Plugins to pause learning or injection, add or forget a fact, export, or clear memories; /xiaoyu commands and built-in memory tools do the same from chat. Everything is stored locally outside the DSH install and profile directories and never uploaded. Conversation text is archived; reasoning, tool calls and tool output are not."
+  }
+}
