@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="xym-whale-body" x1="6" y1="10" x2="24" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#45c5ff"/>
+      <stop offset="1" stop-color="#247fe8"/>
+    </linearGradient>
+    <linearGradient id="xym-whale-belly" x1="10" y1="22" x2="22" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9fbff"/>
+      <stop offset="1" stop-color="#a4e8ff"/>
+    </linearGradient>
+  </defs>
+  <!-- tail -->
+  <path d="M23.5 19.2 C27.6 15.8 29.1 12.1 32.6 10.4 C31.8 15.1 33.2 18.2 34.4 21.3 C30.3 22.2 28 21.6 24.1 23.6 Z" fill="#1d73d8"/>
+  <!-- body -->
+  <path d="M5.3 20.1 C6.2 13.2 11.8 9.2 17.4 10.5 C22.9 11.8 25.4 16.7 24.6 21.9 C23.8 27.1 19.4 30.4 14.2 30.3 C9.3 30.2 4.6 26.9 5.3 20.1 Z" fill="url(#xym-whale-body)"/>
+  <!-- belly -->
+  <path d="M8.5 23.8 C10.5 21.9 18.3 22.2 22 24.5 C20.6 28.2 17.5 30.2 14.1 30.2 C11.2 30.2 9.2 28.1 8.5 23.8 Z" fill="url(#xym-whale-belly)"/>
+  <!-- eye -->
+  <circle cx="11.2" cy="18.3" r="2.1" fill="#0b2340"/>
+  <circle cx="10.5" cy="17.6" r="0.72" fill="#ffffff"/>
+  <!-- small flipper -->
+  <path d="M17.9 24.4 C20.7 24.1 22.4 25.8 22.4 27.6 C20.6 28.2 18.4 27.7 17.3 26.4 C16.6 25.7 17 24.7 17.9 24.4 Z" fill="#1b81df"/>
+  <!-- memory bubbles: three thoughts rising into a spark -->
+  <circle cx="15.4" cy="7.8" r="1.85" fill="#ffd166"/>
+  <circle cx="19.6" cy="5.3" r="1.25" fill="#ffd166"/>
+  <circle cx="11.8" cy="5.2" r="1.1" fill="#ffd166"/>
+  <path d="M15.4 3.3 L16.1 4.8 L17.7 5.4 L16.1 6 L15.4 7.5 L14.7 6 L13.1 5.4 L14.7 4.8 Z" fill="#fff3c3"/>
+</svg>

@@ -1,0 +1,5 @@
+# dsh-xiaoyu-memory — 小鱼 · 记忆与人格延续
+# 安装后由 profile 的 dsh.profile.bundles 引入这一层；本包只插入一个 Host 插件行。
+- insert:
+    - id: xiaoyu-memory
+      name: dsh-xiaoyu-memory
